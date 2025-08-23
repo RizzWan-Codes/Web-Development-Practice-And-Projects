@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <style>
+
+        body{
+            height: 97.52vh;
+            width: 98vw;
+            display: flex;
+            background: radial-gradient(rgb(47, 0, 255), rgb(0, 0, 0));
+            justify-content: center;
+            align-items: center;
+        }
+
+        .circle{
+            height: 100px;
+            width: 100px;
+            border-radius: 50px;
+            font-size: 20px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: #000000;
+            color: white;
+            border-color: aliceblue;
+
+            position: absolute;
+
+            offset-path: circle(150px at center);
+            animation: move 1s linear infinite;
+           
+        }
+
+        .circle:hover{
+            cursor: pointer;
+
+            animation: move 1s linear infinite, glow 1s infinite;
+        }
+
+
+        @keyframes move{
+            to{
+                offset-distance: 100%;
+            }
+        }
+
+        @keyframes glow{
+            0%{
+                box-shadow: 
+                0 0 20px cyan,
+                0 0 30px cyan;
+            }
+
+            50%{
+                box-shadow: 
+                0 0 40px cyan,
+                0 0 50px cyan;
+            }
+
+            100%{
+                box-shadow: 
+                0 0 10px cyan,
+                0 0 20px cyan;
+            }
+        }
+
+        
+    </style>
+
+    <body>
+        <button class="circle" onclick="window.open('https://youtube.com','_blank')">YouTube</button>
+    </body>
+
+</html>
